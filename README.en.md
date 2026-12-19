@@ -14,14 +14,14 @@
 
 ## 0. At a Glance
 
-- **Direction in one sentence**: Give Roadhog **mobility** and **team utility**, plus a **stronger ultimate** — the ultimate throws the hook first, and a hooked enemy becomes **linked** to Roadhog (up to 20 m, cannot escape or use movement abilities); Trash Compactor keeps its live mechanic, and 50% of the absorbed damage becomes a healing aura that continuously heals nearby allies; two new perks: "Blast Round" and "Rock Climber".
+- **Direction in one sentence**: Give Roadhog **mobility** and **team utility**, plus a **stronger ultimate** — the ultimate throws the hook first, and a hooked enemy becomes **linked** to Roadhog (up to 20 m, cannot escape or use movement abilities); Trash Compactor keeps its live mechanic, and 50% of the absorbed damage becomes a healing aura that continuously heals Roadhog and nearby allies; two new perks: "Blast Round" and "Rock Climber".
 - **Core changes**: 2 reworked abilities (Whole Hog, Trash Compactor) + 2 replaced perks (Blast Round, Rock Climber).
 - **Target experience**: (To be filled in: what should feel great for Roadhog players, and what should feel fair to opponents)
 
 | Ability | Live in one line | After rework in one line | Change type |
 | --- | --- | --- | --- |
 | Scrap Gun (Primary Fire) | Two-burst shotgun, 86 damage per shot | Unchanged | Kept |
-| Trash Compactor (Secondary Fire) | Absorbs enemy projectiles and compacts them into a scrap bomb | Keeps the live mechanic (absorbs projectiles, compacts a scrap bomb); 50% of absorbed damage becomes a **healing aura** that continuously heals nearby allies while the ability is active (reusing the "Hogdrogen Exposure" mechanic), lasting 0–2 s with linear healing | Reworked |
+| Trash Compactor (Secondary Fire) | Absorbs enemy projectiles and compacts them into a scrap bomb | Keeps the live mechanic (absorbs projectiles, compacts a scrap bomb); 50% of absorbed damage becomes a **healing aura** that continuously heals Roadhog and nearby allies while the ability is active (reusing the "Hogdrogen Exposure" mechanic, with the same aura radius), lasting 0–2 s with linear healing | Reworked |
 | Chain Hook | 6s cooldown, pulls the target to 4.5 m in front | Base ability unchanged; new perk "Rock Climber" lets it hook walls to pull Roadhog himself | Kept + perk extension |
 | Take a Breather | 35% damage reduction, heals 350 HP over ~3s | Unchanged; using it while linked does not break the chain | Kept |
 | Whole Hog (Ultimate) | Deals damage and knocks back enemies in front | Throws the chain with the left hand (Chain Hook animation) while loading scrap, then opens Whole Hog: a hooked enemy is **linked** to Roadhog (up to 20 m, cannot escape, cannot use movement abilities); on a successful link, Chain Hook is greyed out and locked — if the hook misses, it stays usable as usual; using Take a Breather / Trash Compactor while linked does not break the chain | Reworked |
@@ -164,7 +164,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 ### 4.2 Goals (In Priority Order)
 
 1. **Mobility**: the ultimate's opening hook gives him a way to hold targets; the new perk "Rock Climber" lets Chain Hook pull him to walls — Roadhog no longer has to walk everywhere on foot.
-2. **Team utility**: Trash Compactor keeps its live mechanic, and 50% of the absorbed enemy projectile damage becomes a healing aura that continuously heals nearby allies (reusing the "Hogdrogen Exposure" mechanic), so Roadhog is no longer just a "walking battery".
+2. **Team utility**: Trash Compactor keeps its live mechanic, and 50% of the absorbed enemy projectile damage becomes a healing aura that continuously heals Roadhog and nearby allies (reusing the "Hogdrogen Exposure" mechanic, with the same aura radius), so Roadhog is no longer just a "walking battery".
 3. **Stronger ultimate**: Whole Hog becomes "throw hook first, then open fire"; a hooked enemy becomes **linked** to Roadhog (up to 20 m, no movement abilities), giving the ultimate a decisive target-locking tool.
 
 ### 4.3 Principles / What We Explicitly Don't Do
@@ -190,9 +190,9 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | Item | Live | After rework | Pain points addressed | Design rationale |
 | --- | --- | --- | --- | --- |
 | Whole Hog (Q) | Activates immediately, dealing damage and knockback to enemies in front | **Throws the hook first, then opens Whole Hog**: the left hand throws the chain (Left Shift animation) while loading scrap (ultimate animation); a hooked enemy becomes **linked** to Roadhog (similar to Mauga's ultimate), trapped within a 20 m radius of Roadhog and unable to use movement abilities; on a successful link, Left Shift Chain Hook is greyed out and locked — if the hook misses, it stays usable as normal; using E (Take a Breather) or Right-click (Trash Compactor) while linked **does not break the chain** | Pain points 2, 5 | Gives the ultimate an opening play to hold targets, instead of just pushing people away |
-| Trash Compactor (Right-click) | Absorbs enemy projectiles and compacts them into a scrap bomb | **Keeps the live mechanic** (absorbs projectiles, compacts a scrap bomb); **50%** of absorbed damage becomes a **healing aura** that continuously heals nearby allies while the ability is active (reusing the "Hogdrogen Exposure" mechanic); lasts 0–2 s with linear healing | Pain points 4, 5 | Taking damage no longer just feeds enemy ults — it heals the team |
-| Minor perk · Blast Round (new, replaces "Here, Piggy Piggy") | Here, Piggy Piggy: Chain Hook cooldown reduced by 80% during Whole Hog | After Trash Compactor absorbs damage, the scrap bomb **no longer fires automatically** — it is **stored** (**gun highlights** as the indicator); the **first shot** of your next primary attack (two-burst shotgun) is replaced by the scrap blast round (**knockback removed**), and the second shot is a normal shotgun blast; can combo with Left Shift Chain Hook for a one-shot kill; values reuse Trash Compactor | Pain point 2 | Live scrap bombs fire on their own with poor accuracy; storing it and firing it with your crosshair is more accurate and controllable, and adds a "hook → blast round" kill combo |
-| Major perk · Rock Climber (new, replaces "Toxic Exhaust") | Toxic Exhaust: enemies in front are slowed 30% and take 20 damage/s while Trash Compactor is active | After Chain Hook hits a wall, **hold the ability** to pull yourself to the target; during the pull, the ability refreshes **50%** faster | Pain points 1, 5 | Gives Roadhog a self-sufficient mobility route: climb ledges, flank, take his own positions |
+| Trash Compactor (Right-click) | Absorbs enemy projectiles and compacts them into a scrap bomb | **Keeps the live mechanic** (absorbs projectiles, compacts a scrap bomb); **50%** of absorbed damage becomes a **healing aura** that continuously heals **Roadhog and nearby allies** while the ability is active (reusing the "Hogdrogen Exposure" mechanic, **same aura radius**); lasts 0–2 s with linear healing | Pain points 4, 5 | Taking damage no longer just feeds enemy ults — it heals the team |
+| Minor perk · Blast Round (new, replaces "Here, Piggy Piggy") | Here, Piggy Piggy: Chain Hook cooldown reduced by 80% during Whole Hog | After Trash Compactor absorbs damage, the scrap bomb **no longer fires automatically** — it is **stored** (**gun highlights** as the indicator) and kept until next fired; firing it costs 1 ammo like a normal shot; the **first shot** of your next primary attack (two-burst shotgun) is replaced by the scrap blast round (**knockback removed**), and the second shot is a normal shotgun blast; can combo with Left Shift Chain Hook for a one-shot kill; values reuse Trash Compactor | Pain point 2 | Live scrap bombs fire on their own with poor accuracy; storing it and firing it with your crosshair is more accurate and controllable, and adds a "hook → blast round" kill combo |
+| Major perk · Rock Climber (new, replaces "Toxic Exhaust") | Toxic Exhaust: enemies in front are slowed 30% and take 20 damage/s while Trash Compactor is active | Chain Hook **hits a wall while holding Left Shift the whole time**: Roadhog moves toward the impact point at **15 m/s** (range reuses Chain Hook's 20 m, max ~1.33 s, movement reuses Widowmaker's Grappling Hook); **only while moving**, Shift's cooldown progresses **50%** faster; releasing Shift stops the pull; **hitting an enemy does not trigger the pull** (enemy hits take priority); the hook thrown by the ultimate does not count | Pain points 1, 5 | Gives Roadhog a self-sufficient mobility route: climb ledges, flank, take his own positions |
 | Unchanged | Scrap Gun, Chain Hook base, Take a Breather, minor perk "Scrap Hook", major perk "Hogdrogen Exposure" | Keep 2026-12-18 values | — | — |
 
 > Note: Once Whole Hog links an enemy, Chain Hook is locked, which makes the old minor perk "Here, Piggy Piggy" (reduces Chain Hook cooldown during Whole Hog) almost useless — so it is replaced by "Blast Round".
@@ -214,16 +214,17 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 #### ② Trash Compactor (Right-click, reworked)
 
-- **What changes**: **Keeps the live ability mechanic** — absorbs enemy projectiles and compacts them into a scrap bomb. On top of that: **50%** of the absorbed damage becomes a **healing aura** that **continuously heals nearby allies** while the ability is active, reusing the "Hogdrogen Exposure" perk mechanic (Take a Breather also heals nearby allies for 50% of its healing).
+- **What changes**: **Keeps the live ability mechanic** — absorbs enemy projectiles and compacts them into a scrap bomb. On top of that: **50%** of the absorbed damage becomes a **healing aura** that **continuously heals Roadhog and nearby allies** while the ability is active, reusing the "Hogdrogen Exposure" perk mechanic (Take a Breather also heals nearby allies for 50% of its healing), with the **same aura radius as "Hogdrogen Exposure"**.
 - **Duration and numbers**: The ability lasts **0–2 s** (max 2 s, depending on when the player fires); total aura healing = absorbed damage × 50%, delivered as **linear healing** over the duration.
-  - Example: absorb 200 damage over 2 s → the aura heals allies for **100** in total.
+  - Example: absorb 200 damage over 2 s → the aura heals **Roadhog and nearby allies** for **100** in total.
 - **Pain points addressed**: Pain point 4 (Walking Battery effect), pain point 5 (no way to protect teammates / no team utility).
-- **What it solves**: Absorbing damage is no longer pure enemy ult charge — it feeds healing back to allies through an aura.
+- **What it solves**: Absorbing damage is no longer pure enemy ult charge — it feeds healing back to Roadhog and his allies through an aura.
 
 #### ③ Minor Perk · Blast Round (new, replaces "Here, Piggy Piggy")
 
 - **What changes**: With this perk selected, after Trash Compactor absorbs damage it **no longer fires a scrap bomb automatically** (live: fires one forward automatically after absorbing) — instead the bomb is **stored**. The **first shot** of Roadhog's **next primary attack (two-burst shotgun)** is replaced by this **scrap blast round** (**knockback removed**), and the **second shot** remains a normal shotgun blast.
 - **Stored indicator**: While a scrap blast round is stored, Roadhog's **gun glows/highlights**.
+- **Retention and cost**: The stored scrap blast round is **kept until you next fire it**; firing it **consumes 1 ammo, the same as a normal primary shot**.
 - **Combo use**: This shot can be paired with Left Shift Chain Hook — land the hook, then follow up with the blast round for a **one-shot combo**.
 - **Numbers**: **Reuses Trash Compactor's values.**
 - **Pain points addressed**: Pain point 2.
@@ -231,7 +232,13 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 #### ④ Major Perk · Rock Climber (new, replaces "Toxic Exhaust")
 
-- **What changes**: After Chain Hook hits a wall, **hold the ability** to pull yourself toward the impact point; during the pull, the ability refreshes **50%** faster.
+- **Trigger**: With this perk equipped, Chain Hook must **hit a wall** and the player must **hold Left Shift the whole time** — then Roadhog moves toward the hook's impact point.
+- **Movement mechanic**: Reuses Widowmaker's Grappling Hook movement; the **range reuses Chain Hook's 20 m**; **movement speed is 15 m/s**.
+- **Max pull time**: 20 m ÷ 15 m/s ≈ **1.33 s** (derived: time to cover the full 20 m range).
+- **Cooldown progression**: **Only while moving**, Shift's cooldown progresses **50%** faster.
+- **Cancelling**: **Releasing Shift** mid-pull aborts the movement (same as Widowmaker's Grappling Hook — release to stop).
+- **Priority**: Chain Hook **hitting an enemy does not trigger the pull** — hitting an enemy has the highest priority.
+- **Interaction with the ultimate**: The hook thrown by Whole Hog **does not count** as a movement trigger for this perk.
 - **Pain points addressed**: Pain point 1 (no mobility, paying a toll to get into position), pain point 5 (cannot take position or create space).
 - **What it solves**: Gives Roadhog his own mobility route — hook walls to get around, climb to high ground, flank.
 
@@ -252,11 +259,8 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 - [ ] Duration of the link (until Whole Hog ends, or is there a separate cap?)
 - [ ] What breaks the chain (cleanse, CC immunity, target death, exceeding 20 m?)
 - [ ] What decides the left/right knockback direction once the chain goes taut
-- [ ] Radius of the healing aura (does it reuse the "Hogdrogen Exposure" aura radius?)
-- [ ] Does the aura heal allies only (can Roadhog himself benefit?)
-- [ ] Does the stored scrap blast round have a time limit before it expires?
-- [ ] When the first shot is replaced by the blast round, are ammo consumption and reloading unchanged?
-- [ ] Pull speed, max distance, and the exact start/end of the "50% faster refresh" for "Rock Climber"
+- [ ] For "Rock Climber", does "50% faster cooldown progression" mean cooldown recovery ×1.5 while moving, or scaling down the remaining cooldown
+- [ ] How "Rock Climber"'s pull is interrupted by crowd control / death mid-move
 - [ ] The hook detection window and hit priority after Whole Hog is activated
 
 ---
@@ -269,8 +273,8 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | --- | --- | --- |
 | Whole Hog (Q) · Rework concept | ![Whole Hog rework concept](images/demo/demo-whole-hog-01.webp) | Ultimate throws the hook first: a hooked enemy becomes linked to Roadhog (green ring in the image), then Whole Hog opens fire |
 | Whole Hog (Q) · Video demo | [▶ Watch the demo video (mp4, ~4 s)](images/demo/demo-whole-hog-02.mp4) | Hook lands, Whole Hog opens fire and burns/knocks back nearby enemies |
-| Trash Compactor (Right-click) · Rework concept | ![Trash Compactor rework concept](images/demo/demo-trash-compactor-01.webp) | Absorbs enemy projectiles; 50% of the damage becomes a healing aura that heals nearby allies during the ability while still compacting a scrap bomb |
-| Major perk · Rock Climber · Rework concept | ![Rock Climber concept: Chain Hook hits a high wall](images/demo/demo-rock-climber-01.webp) ![Rock Climber concept: Chain Hook hits a wall, ready to pull](images/demo/demo-rock-climber-02.webp) | After Chain Hook hits a wall (green marker in the image), hold the ability to pull Roadhog toward it; during the pull, the ability refreshes 50% faster |
+| Trash Compactor (Right-click) · Rework concept | ![Trash Compactor rework concept](images/demo/demo-trash-compactor-01.webp) | Absorbs enemy projectiles; 50% of the damage becomes a healing aura that heals Roadhog and nearby allies during the ability while still compacting a scrap bomb |
+| Major perk · Rock Climber · Rework concept | ![Rock Climber concept: Chain Hook hits a high wall](images/demo/demo-rock-climber-01.webp) ![Rock Climber concept: Chain Hook hits a wall, ready to pull](images/demo/demo-rock-climber-02.webp) | Chain Hook hits a wall (green marker in the image) while holding Shift the whole time: Roadhog pulls toward the impact point at 15 m/s (up to 20 m, ~1.33 s); only while moving does Shift's cooldown progress 50% faster; releasing Shift stops the pull; hitting an enemy does not trigger the pull |
 
 ---
 
@@ -302,6 +306,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | 2026-12-20 | Added cover image; revised Whole Hog per the author's latest spec: 20 m link (similar to Mauga's ultimate), no movement abilities for the linked enemy, Chain Hook locked only on a successful link; E / Right-click no longer break the chain; added ultimate hook stats (range 20 m, damage 25) and Chain Hook range/damage |
 | 2026-12-20 | Refined Right-click "Trash Compactor": keeps the live mechanic; 50% of absorbed damage becomes a healing aura that continuously heals nearby allies (reusing "Hogdrogen Exposure"), lasts 0–2 s with linear healing (e.g. absorb 200 → heal 100) |
 | 2026-12-20 | Refined minor perk "Blast Round": no longer auto-fires after absorbing — the bomb is stored (gun highlights); the first shot of the next primary attack becomes the scrap blast round (knockback removed), the second shot stays a normal shotgun blast; combos with Chain Hook for a one-shot; values reuse Trash Compactor |
+| 2026-12-20 | Per author corrections: Trash Compactor's healing aura now heals Roadhog and allies, radius reuses "Hogdrogen Exposure"; Blast Round is kept until next fired and costs 1 ammo; refined "Rock Climber" (hit a wall + hold Shift the whole time, reuses Widowmaker's Grappling Hook, 20 m / 15 m/s, max ~1.33 s, cooldown +50% only while moving, enemy hits take priority, the ultimate's hook does not count) |
 
 ---
 
