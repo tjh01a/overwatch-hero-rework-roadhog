@@ -1,0 +1,155 @@
+{
+  "hero": "roadhog",
+  "hero_zh": "路霸",
+  "game": "Overwatch 2",
+  "role": "重装",
+  "patch": "2026-12-18",
+  "season": "第6赛季：追影",
+  "verified_on": "2026-12-19",
+  "sources": [
+    "https://ow.blizzard.cn/news/patch-notes/live/2026/10/",
+    "https://ow.blizzard.cn/news/patch-notes/live/2026/12/",
+    "https://overwatch.blizzard.com/zh-tw/news/patch-notes/"
+  ],
+  "base_health": {
+    "value": 600,
+    "source": "官方原文",
+    "note": "2026-12-08 补丁：从 650 降低至 600"
+  },
+  "abilities": {
+    "Scrap Gun": {
+      "name_zh": "爆裂枪（主要攻击模式）",
+      "type": "primary",
+      "source": "官方原文",
+      "description": "每次齐射打出两连发；每发中心 1 枚大号弹丸 + 16 枚霰弹弹丸",
+      "bursts_per_volley": 2,
+      "ammo": 12,
+      "damage_per_shot": 86,
+      "damage_per_shot_breakdown": "中心弹丸 30 + 外侧弹丸 3.5 × 16 = 86",
+      "damage_per_volley": {
+        "value": 172,
+        "source": "推算",
+        "formula": "86 × 2"
+      },
+      "critical_damage_multiplier": 1.5,
+      "pellet_count_outer": 16,
+      "spread_degrees": 6,
+      "falloff_range_m": "20-35",
+      "projectile_speed_mps": 100,
+      "reload_seconds": 1.75,
+      "patch_change": "2026-12-08：每次射击总伤害 108→86（内侧 40→30，外侧 4.25→3.5）"
+    },
+    "Trash Compactor": {
+      "name_zh": "废品压缩器（辅助攻击模式）",
+      "type": "secondary",
+      "source": "官方原文（部分数值为 2026-10-07 重做时公布，后续补丁未列出改动）",
+      "description": "激活后吸收身前射弹 2 秒，随后射出一发爆炸性射弹，伤害取决于吸收量",
+      "absorb_duration_seconds": 2,
+      "explosion_damage_min": 75,
+      "explosion_damage_max": 170,
+      "damage_conversion_rate": 0.25,
+      "inner_radius_m": 2,
+      "outer_radius_m": 6,
+      "falloff_multiplier": 0.3,
+      "impact_damage": {
+        "value": 10,
+        "source": "2026-10-07 重做说明，待游戏内核对"
+      },
+      "move_speed_penalty": 0.15,
+      "explosion_knockback_horizontal": 5,
+      "explosion_knockback_vertical": 4,
+      "cooldown_seconds_5v5": {
+        "value": 13,
+        "source": "官方原文",
+        "note": "2026-12-08 补丁：11→13 秒"
+      },
+      "cooldown_seconds_6v6": "待核对",
+      "patch_change": "2026-12-08：冷却 11→13 秒；最大爆炸伤害 200→170；伤害转化比例 30%→25%；爆炸击退降低"
+    },
+    "Chain Hook": {
+      "name_zh": "链钩",
+      "type": "ability1",
+      "source": "官方原文",
+      "description": "勾中敌人并拉到面前",
+      "cooldown_seconds_5v5": 6,
+      "cooldown_seconds_6v6": 7,
+      "pull_end_distance_m": 4.5,
+      "stun_after_pull_seconds": 0.3,
+      "range_m": "待核对",
+      "damage": "待核对",
+      "patch_change": "2026-10-07 重做：击晕 0.4→0.3 秒；拉至距离 3→4.5 米；5v5 冷却 7→6 秒，6v6 8→7 秒"
+    },
+    "Take a Breather": {
+      "name_zh": "呼吸器",
+      "type": "ability2",
+      "source": "官方原文 + 推算",
+      "description": "消耗资源持续治疗自身并减免受到的伤害",
+      "damage_reduction": 0.35,
+      "resource_drain_per_second": 33,
+      "resource_regeneration_per_second": 10,
+      "max_duration_seconds": {
+        "value": 3.03,
+        "source": "推算",
+        "formula": "100 点资源 ÷ 每秒消耗 33 ≈ 3.03 秒"
+      },
+      "total_healing": 350,
+      "heal_per_second": {
+        "value": 115.5,
+        "source": "推算",
+        "formula": "350 ÷ 3.03 ≈ 115.5 每秒"
+      },
+      "cooldown_seconds": 2,
+      "patch_change": "2026-12-08：资源回复 12.5→10 每秒；2026-12-18：资源消耗 50→33 每秒，总治疗量 400→350"
+    },
+    "Whole Hog": {
+      "name_zh": "鸡飞狗跳（终极技能）",
+      "type": "ultimate",
+      "source": "游戏内技能面板截图（2026-12-19 核对）",
+      "description": "对面前的敌人造成持续伤害并将其击退",
+      "ultimate_cost": 2700,
+      "ammo": "无限",
+      "damage_per_shot": {
+        "base": 112,
+        "max_falloff": 33.6
+      },
+      "pellets_per_shot": 16,
+      "spread_degrees": {
+        "horizontal": 20,
+        "vertical": 2
+      },
+      "falloff_range_m": "20-40",
+      "duration_seconds": 8,
+      "max_knockback_mps": 16,
+      "projectile_size_m": 0.02,
+      "move_speed_penalty_while_firing": 0.25,
+      "tags": ["暴击", "即时命中", "装填", "变身"],
+      "evidence": "images/evidence/evidence-whole-hog-stats-01.png"
+    },
+    "Perks": {
+      "name_zh": "威能",
+      "type": "perk",
+      "source": "官方原文",
+      "minor": [
+        {
+          "name_zh": "废料链钩",
+          "effect": "装填弹药量从 2 发增加至 4 发"
+        },
+        {
+          "name_zh": "小猪快来",
+          "effect": "鸡飞狗跳期间，链钩的冷却时间缩短 80%"
+        }
+      ],
+      "major": [
+        {
+          "name_zh": "氢气暴露",
+          "effect": "呼吸器现在为附近盟友恢复其治疗量的 40%",
+          "note": "2026-12-08：盟友治疗比例 50%→40%"
+        },
+        {
+          "name_zh": "剧毒废气",
+          "effect": "废品压缩器激活时，路霸面前的敌人减速 30%，每秒受到 20 点伤害"
+        }
+      ]
+    }
+  }
+}
