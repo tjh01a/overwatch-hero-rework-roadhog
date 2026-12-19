@@ -2,6 +2,10 @@
 
 [简体中文](README.md) ｜ **English**
 
+> **Unofficial · Fan-made**: a player-created game design concept, not official Blizzard content.
+>
+> `unofficial` `fan-made` `game-design` `overwatch` `hero-rework`
+
 ![Cover: Overwatch Hero Rework Plan · Roadhog](images/cover.png)
 
 ---
@@ -264,3 +268,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 - **Unofficial fan project**: This repository is not affiliated with Blizzard Entertainment; all opinions are the author's own. Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
 - **Original content license**: Original text, rework concepts, and demo assets in this repo are licensed under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike), no commercial use.
+
+---
+
+*Author: tangjunhao*
