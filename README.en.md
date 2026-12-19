@@ -258,7 +258,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | Whole Hog (Q) · Rework concept | ![Whole Hog rework concept](images/demo/demo-whole-hog-01.webp) | Ultimate throws the hook first: a hooked enemy is Tethered (green ring in the image), then Whole Hog opens fire |
 | Whole Hog (Q) · Video demo | [▶ Watch the demo video (mp4, ~4 s)](images/demo/demo-whole-hog-02.mp4) | Hook lands, Whole Hog opens fire and burns/knocks back nearby enemies |
 | Trash Compactor (Right-click) · Rework concept | ![Trash Compactor rework concept](images/demo/demo-trash-compactor-01.webp) | Absorbs enemy projectiles; 50% of the damage becomes healing for Roadhog and allies while still compacting a scrap bomb |
-| Major perk · Rock Climber | (Image to be added) | Chain Hook hits a wall → hold to pull Roadhog himself over |
+| Major perk · Rock Climber · Rework concept | ![Rock Climber concept: Chain Hook hits a high wall](images/demo/demo-rock-climber-01.webp) ![Rock Climber concept: Chain Hook hits a wall, ready to pull](images/demo/demo-rock-climber-02.webp) | After Chain Hook hits a wall (green marker in the image), hold the ability to pull Roadhog toward it; during the pull, the ability refreshes 50% faster |
 
 ---
 
@@ -286,6 +286,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | 2026-12-20 | Added Trash Compactor (Right-click) rework concept image |
 | 2026-12-20 | Repo scoped to Roadhog only: docs/data/images moved to repo root, multi-hero template removed; added English README.en.md |
 | 2026-12-20 | Hero and ability names aligned with the official Simplified Chinese localization (渣客女王, 命令怒吼); repo renamed to "守望先锋英雄重做计划-路霸" |
+| 2026-12-20 | Added two concept images for the major perk "Rock Climber" (Chain Hook hits a wall → hold to pull in) |
 
 ---
 
@@ -310,7 +311,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 - [x] Section 4: rework goals and principles
 - [x] Section 5: change summary + ability-by-ability details
 - [ ] Sections 5.3 / 5.4: number checks and pending numbers
-- [x] Section 6: demo images/video for Whole Hog and Trash Compactor (still missing: Rock Climber)
+- [x] Section 6: demo images/video for Whole Hog, Trash Compactor, and Rock Climber
 - [ ] Section 7: put on the "balance team" hat and poke holes in your own plan
 - [ ] Fill in or remove the "to verify" rows in the live data table
 - [ ] Keep `README.en.md` in sync after the Chinese version is finalized
