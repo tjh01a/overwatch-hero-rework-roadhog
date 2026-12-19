@@ -1,4 +1,4 @@
-# Roadhog · Hero Rework Plan (Overwatch)
+# Overwatch Hero Rework Plan · Roadhog
 
 [简体中文](README.md) ｜ **English**
 
@@ -285,6 +285,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | 2026-12-20 | Added Whole Hog concept image, ultimate demo video (~4 s) and in-game ability panel screenshot; completed live Whole Hog data |
 | 2026-12-20 | Added Trash Compactor (Right-click) rework concept image |
 | 2026-12-20 | Repo scoped to Roadhog only: docs/data/images moved to repo root, multi-hero template removed; added English README.en.md |
+| 2026-12-20 | Hero and ability names aligned with the official Simplified Chinese localization (渣客女王, 命令怒吼); repo renamed to "守望先锋英雄重做计划-路霸" |
 
 ---
 
