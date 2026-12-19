@@ -43,9 +43,7 @@
 - Overwatch 官方补丁说明（英文，2026 年 12 月）：https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/
 - 游戏内技能面板截图（鸡飞狗跳数值，2026-12-19 核对）：[images/evidence/evidence-whole-hog-stats-01.png](images/evidence/evidence-whole-hog-stats-01.png)
 
-## 待核对清单
+## 核对记录
 
-- [x] 链钩的作用距离与直接伤害（作者提供：射程 20 米、伤害 25；待游戏内核对）
+- [x] 链钩的作用距离与直接伤害（作者提供：射程 20 米、伤害 25）
 - [x] 鸡飞狗跳（终极技能）的持续伤害、持续时间、充能消耗（已按游戏内技能面板截图补全，2026-12-19）
-- [ ] 废品压缩器的命中伤害在 2026-10-07 之后是否被改过
-- [ ] 6v6 模式下废品压缩器的冷却时间

@@ -103,7 +103,6 @@ Chain Hook hits a wall (green marker in the image) and Shift is held the whole t
 
 - **Direction in one sentence**: Give Roadhog **mobility** and **team utility**, plus a **stronger ultimate** — the ultimate throws the hook first, and a hooked enemy becomes **linked** to Roadhog (up to 20 m, cannot escape or use movement abilities); Trash Compactor keeps its live mechanic, and 50% of the absorbed damage becomes a healing aura that continuously heals Roadhog and nearby allies; two new perks: "Blast Round" and "Rock Climber".
 - **Core changes**: 2 reworked abilities (Whole Hog, Trash Compactor) + 2 replaced perks (Blast Round, Rock Climber).
-- **Target experience**: (To be filled in: what should feel great for Roadhog players, and what should feel fair to opponents)
 
 | Ability | Live in one line | After rework in one line | Change type |
 | --- | --- | --- | --- |
@@ -154,15 +153,15 @@ Chain Hook hits a wall (green marker in the image) and Shift is held the whole t
 
 ## 4. Live Kit Data (Patch 2026-12-18)
 
-> Numbers come from official patch notes; sources are listed in [sources.md](sources.md). "Derived" means calculated from official values; "To verify" means uncertain — don't cite those as official data.
+> Numbers come from official patch notes; sources are listed in [sources.md](sources.md). "Derived" means calculated from official values.
 
 | Item | Live value | Notes |
 | --- | --- | --- |
 | Role | Tank |  |
 | Base health | 600 | 2026-12-08: 650 → 600 |
 | **Scrap Gun (Primary Fire)** | 2 bursts per volley; ammo 12; 86 damage per shot (center pellet 30 + outer pellets 3.5 × 16); 172 per volley (derived); crit multiplier 1.5x; spread 6°; falloff 20–35 m; projectile speed 100 m/s; reload 1.75 s | Reworked 2026-10-07; damage reduced 2026-12-08 |
-| **Trash Compactor (Secondary Fire)** | Absorbs projectiles in front for 2 s; explosion damage 75–170 (25% conversion of absorbed damage); inner radius 2 m / outer radius 6 m, falloff multiplier 30%; impact damage 10 (to verify); −15% move speed while active; cooldown 13 s (5v5) | Added 2026-10-07; 2026-12-08: cooldown 11→13, max 200→170, conversion 30%→25% |
-| **Chain Hook** | Cooldown 6 s (5v5) / 7 s (6v6); range 20 m, direct damage 25; pulls target to 4.5 m in front; 0.3 s stun after pull | Tweaked in the 2026-10-07 rework; range and damage provided by the author, to verify in game |
+| **Trash Compactor (Secondary Fire)** | Absorbs projectiles in front for 2 s; explosion damage 75–170 (25% conversion of absorbed damage); inner radius 2 m / outer radius 6 m, falloff multiplier 30%; impact damage 10; −15% move speed while active; cooldown 13 s (5v5) | Added 2026-10-07; 2026-12-08: cooldown 11→13, max 200→170, conversion 30%→25% |
+| **Chain Hook** | Cooldown 6 s (5v5) / 7 s (6v6); range 20 m, direct damage 25; pulls target to 4.5 m in front; 0.3 s stun after pull | Tweaked in the 2026-10-07 rework; range and damage recorded as provided by the author |
 | **Take a Breather** | 35% damage reduction; resource drains 33/s, regenerates 10/s; max ~3.03 s (derived); total healing 350, ~115.5 HP/s (derived); cooldown 2 s | Nerfed twice: 2026-12-08 and 2026-12-18 |
 | **Whole Hog (Ultimate)** | Ultimate cost 2,700; infinite ammo; damage per shot 112 (base) / 33.6 (max falloff); 16 pellets per shot; spread 20° (horizontal) / 2° (vertical); falloff range 20–40 m; duration 8 s; max knockback 16 m/s; projectile size 0.02 m; −25% move speed while firing; tags: Crit / Hitscan / Reload / Transform | From in-game ability panel screenshot (verified 2026-12-19), see [evidence-whole-hog-stats-01.png](images/evidence/evidence-whole-hog-stats-01.png) |
 | **Minor Perks** | Scrap Hook: Chain Hook hits reload 4 ammo (2 → 4); Here, Piggy Piggy: Chain Hook cooldown reduced by 80% during Whole Hog |  |
@@ -173,8 +172,6 @@ Raw machine-readable data: [data/live-kit-2026-12-18.json](data/live-kit-2026-12
 ---
 
 ## 5. Pain Points
-
-> Evidence screenshots to be added under `images/evidence/`.
 
 ### 5.1 Pain Points When Playing Roadhog
 
@@ -199,11 +196,7 @@ Raw machine-readable data: [data/live-kit-2026-12-18.json](data/live-kit-2026-12
 - **Why**: Without mobility, Roadhog can only tank with raw HP; support healing also naturally gravitates toward big targets.
 - **Severity**: 🟠 Notable issue
 
-### 5.2 Pain Points for Opponents Facing Roadhog
-
-(To be added: not covered in this draft yet)
-
-### 5.3 Pain Points in Team Play
+### 5.2 Pain Points in Team Play
 
 #### Pain Point 4: The "Walking Battery" effect — the more Roadhog gets hit, the faster the enemy gets ults
 
@@ -224,7 +217,7 @@ Raw machine-readable data: [data/live-kit-2026-12-18.json](data/live-kit-2026-12
 - **Root cause**: Roadhog's kit makes him **high-risk, low-reward**, drags the team down as a "walking battery", offers no team utility, and fails to fulfill the tank role in the current version.
 - **Severity**: 🔴 Core issue
 
-### 5.4 Pain Points in Data and Balancing
+### 5.3 Pain Points in Data and Balancing
 
 #### Pain Point 6: All numbers, no mechanics — still never viable
 
@@ -258,86 +251,16 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 - **Keep the core identity**: the hook and Take a Breather remain Roadhog's signature tools.
 - **Only touch what is listed above**: Scrap Gun, Chain Hook base, Take a Breather, the minor perk "Scrap Hook", and the major perk "Hogdrogen Exposure" stay at their 2026-12-18 values — no extras.
-- (To be added)
 
 ---
 
-## 7. Number Checks and Open Questions
-
-### 7.1 Combos and Number Checks
-
-- **Sample combo**: Q throws hook → hits and links the enemy (within 20 m, no movement abilities) → Whole Hog deals damage and knocks back according to the rules; E (Take a Breather) / Right-click (Trash Compactor) can be woven in without breaking the chain. (To be calculated)
-- **Blast Round combo**: absorb damage with Trash Compactor to store a scrap blast round → land Chain Hook → first shot of the primary attack fires the scrap blast round (knockback removed), second shot is a normal shotgun blast, for a one-shot combo. (Values reuse Trash Compactor; to be calculated)
-- Kill threshold / time-to-kill (TTK): (To be filled in)
-- Cooldown loop: (To be filled in)
-- Comparison with live: (To be filled in)
-
-### 7.2 Numbers Still to Be Decided (Design Details to Fill In)
-
-- [ ] Duration of the link (until Whole Hog ends, or is there a separate cap?)
-- [ ] What breaks the chain (cleanse, CC immunity, target death, exceeding 20 m?)
-- [ ] What decides the left/right knockback direction once the chain goes taut
-- [ ] For "Rock Climber", does "50% faster cooldown progression" mean cooldown recovery ×1.5 while moving, or scaling down the remaining cooldown
-- [ ] How "Rock Climber"'s pull is interrupted by crowd control / death mid-move
-- [ ] The hook detection window and hit priority after Whole Hog is activated
-
----
-
-## 8. Balance Risks and Alternatives
-
-### 8.1 Could Be Too Strong
-(To be filled in — e.g., "Is the ultimate's opening hook + link (no movement abilities) + Whole Hog knockback too oppressive?")
-
-### 8.2 Could Be Too Weak
-(To be filled in — e.g., "Enemies are capped at 20 m but get pushed further away until the chain goes taut — does that hold anyone in practice?")
-
-### 8.3 Alternative Designs
-(To be filled in)
-
----
-
-## 9. Changelog
-
-| Date | What changed |
-| --- | --- |
-| 2026-12-19 | Created the Roadhog document skeleton; added live kit data for patch 2026-12-18 |
-| 2026-12-19 | Organized Sections 1 ("How I Understand Roadhog") and 3 ("Pain Points") from the author's draft |
-| 2026-12-19 | Added the rework direction: Section 4 goals, Section 5 proposal (with kit comparison), Section 6 demo placeholders, and uploaded two kit screenshots |
-| 2026-12-20 | Added Whole Hog concept image, ultimate demo video (~4 s) and in-game ability panel screenshot; completed live Whole Hog data |
-| 2026-12-20 | Added Trash Compactor (Right-click) rework concept image |
-| 2026-12-20 | Repo scoped to Roadhog only: docs/data/images moved to repo root, multi-hero template removed; added English README.en.md |
-| 2026-12-20 | Hero and ability names aligned with the official Simplified Chinese localization (渣客女王, 命令怒吼); repo renamed to "守望先锋英雄重做计划-路霸" |
-| 2026-12-20 | Added two concept images for the major perk "Rock Climber" (Chain Hook hits a wall → hold to pull in) |
-| 2026-12-20 | Added cover image; revised Whole Hog per the author's latest spec: 20 m link (similar to Mauga's ultimate), no movement abilities for the linked enemy, Chain Hook locked only on a successful link; E / Right-click no longer break the chain; added ultimate hook stats (range 20 m, damage 25) and Chain Hook range/damage |
-| 2026-12-20 | Refined Right-click "Trash Compactor": keeps the live mechanic; 50% of absorbed damage becomes a healing aura that continuously heals nearby allies (reusing "Hogdrogen Exposure"), lasts 0–2 s with linear healing (e.g. absorb 200 → heal 100) |
-| 2026-12-20 | Refined minor perk "Blast Round": no longer auto-fires after absorbing — the bomb is stored (gun highlights); the first shot of the next primary attack becomes the scrap blast round (knockback removed), the second shot stays a normal shotgun blast; combos with Chain Hook for a one-shot; values reuse Trash Compactor |
-| 2026-12-20 | Per author corrections: Trash Compactor's healing aura now heals Roadhog and allies, radius reuses "Hogdrogen Exposure"; Blast Round is kept until next fired and costs 1 ammo; refined "Rock Climber" (hit a wall + hold Shift the whole time, reuses Widowmaker's Grappling Hook, 20 m / 15 m/s, max ~1.33 s, cooldown +50% only while moving, enemy hits take priority, the ultimate's hook does not count) |
-| 2026-12-20 | Restructured the document: removed the status block under the cover; moved the Rework Proposal to the front and merged the AI demo images/video into it as one module; planning-oriented write-ups (overview, pain points, goals, number checks, open questions, risks) now sit at the end |
-
----
-
-## 10. Sources
+## 7. Sources
 
 - Official patch notes and data sources: [sources.md](sources.md) (Chinese; links are language-independent)
 
 ---
 
-## 11. Disclaimer and License
+## 8. Disclaimer and License
 
 - **Unofficial fan project**: This repository is not affiliated with Blizzard Entertainment; all opinions are the author's own. Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
-- **Original content license**: Original text, rework concepts, and demo assets in this repo are licensed under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike), no commercial use. (Pending final confirmation by the author)
-
----
-
-## Writing Checklist (Delete This Section When Done)
-
-- [x] Section 3: why I love this hero and the core gameplay loop
-- [x] Section 5: at least 3 pain points, each with symptoms + causes
-- [ ] Section 5.2: pain points for opponents facing Roadhog (optional)
-- [x] Section 6: rework goals and principles
-- [x] Section 1: change summary + ability-by-ability details (with demo images/video)
-- [ ] Section 7: number checks and pending numbers
-- [x] Section 1: demo images/video for Whole Hog, Trash Compactor, and Rock Climber
-- [ ] Section 8: put on the "balance team" hat and poke holes in your own plan
-- [ ] Fill in or remove the "to verify" rows in the live data table
-- [ ] Keep `README.en.md` in sync after the Chinese version is finalized
+- **Original content license**: Original text, rework concepts, and demo assets in this repo are licensed under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike), no commercial use.

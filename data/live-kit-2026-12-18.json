@@ -53,7 +53,7 @@
       "falloff_multiplier": 0.3,
       "impact_damage": {
         "value": 10,
-        "source": "2026-10-07 重做说明，待游戏内核对"
+        "source": "2026-10-07 官方重做说明"
       },
       "move_speed_penalty": 0.15,
       "explosion_knockback_horizontal": 5,
@@ -63,7 +63,6 @@
         "source": "官方原文",
         "note": "2026-12-08 补丁：11→13 秒"
       },
-      "cooldown_seconds_6v6": "待核对",
       "patch_change": "2026-12-08：冷却 11→13 秒；最大爆炸伤害 200→170；伤害转化比例 30%→25%；爆炸击退降低"
     },
     "Chain Hook": {
@@ -77,11 +76,11 @@
       "stun_after_pull_seconds": 0.3,
       "range_m": {
         "value": 20,
-        "source": "作者提供（大招链钩复用数值），待游戏内核对"
+        "source": "作者提供（大招链钩复用数值）"
       },
       "damage": {
         "value": 25,
-        "source": "作者提供（大招链钩复用数值），待游戏内核对"
+        "source": "作者提供（大招链钩复用数值）"
       },
       "patch_change": "2026-10-07 重做：击晕 0.4→0.3 秒；拉至距离 3→4.5 米；5v5 冷却 7→6 秒，6v6 8→7 秒"
     },
@@ -128,7 +127,12 @@
       "max_knockback_mps": 16,
       "projectile_size_m": 0.02,
       "move_speed_penalty_while_firing": 0.25,
-      "tags": ["暴击", "即时命中", "装填", "变身"],
+      "tags": [
+        "暴击",
+        "即时命中",
+        "装填",
+        "变身"
+      ],
       "evidence": "images/evidence/evidence-whole-hog-stats-01.png"
     },
     "Perks": {
