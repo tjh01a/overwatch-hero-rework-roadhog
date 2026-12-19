@@ -2,6 +2,8 @@
 
 [简体中文](README.md) ｜ **English**
 
+![Cover: Overwatch Hero Rework Plan · Roadhog](images/cover.png)
+
 > Status: ✍️ First draft　｜　Data baseline: Patch 2026-12-18 (Season 6 "Chasing Shadows")　｜　Last updated: 2026-12-20
 >
 > Data file [data/live-kit-2026-12-18.json](data/live-kit-2026-12-18.json) · Patch history [sources.md](sources.md) · Data & image conventions [docs/data-conventions.md](docs/data-conventions.md)
@@ -12,7 +14,7 @@
 
 ## 0. At a Glance
 
-- **Direction in one sentence**: Give Roadhog **mobility** and **team utility**, plus a **stronger ultimate** — the ultimate now throws the hook first and tethers the enemy on hit; 50% of the damage absorbed by Trash Compactor is converted into healing; two new perks: "Blast Round" and "Rock Climber".
+- **Direction in one sentence**: Give Roadhog **mobility** and **team utility**, plus a **stronger ultimate** — the ultimate throws the hook first, and a hooked enemy becomes **linked** to Roadhog (up to 20 m, cannot escape or use movement abilities); 50% of the damage absorbed by Trash Compactor is converted into healing; two new perks: "Blast Round" and "Rock Climber".
 - **Core changes**: 2 reworked abilities (Whole Hog, Trash Compactor) + 2 replaced perks (Blast Round, Rock Climber).
 - **Target experience**: (To be filled in: what should feel great for Roadhog players, and what should feel fair to opponents)
 
@@ -21,8 +23,8 @@
 | Scrap Gun (Primary Fire) | Two-burst shotgun, 86 damage per shot | Unchanged | Kept |
 | Trash Compactor (Secondary Fire) | Absorbs enemy projectiles and compacts them into a scrap bomb | 50% of absorbed projectile damage is converted into healing for Roadhog and allies; still compacts a scrap bomb | Reworked |
 | Chain Hook | 6s cooldown, pulls the target to 4.5 m in front | Base ability unchanged; new perk "Rock Climber" lets it hook walls to pull Roadhog himself | Kept + perk extension |
-| Take a Breather | 35% damage reduction, heals 350 HP over ~3s | Unchanged; new interaction: using Take a Breather removes Tether | Kept |
-| Whole Hog (Ultimate) | Deals damage and knocks back enemies in front | Throws the hook first: a hooked enemy is Tethered beside Roadhog and cannot escape; then Roadhog opens fire with Whole Hog, dealing damage and knockback; Chain Hook (Left Shift) is locked and unusable during the ultimate | Reworked |
+| Take a Breather | 35% damage reduction, heals 350 HP over ~3s | Unchanged; using it while linked does not break the chain | Kept |
+| Whole Hog (Ultimate) | Deals damage and knocks back enemies in front | Throws the chain with the left hand (Chain Hook animation) while loading scrap, then opens Whole Hog: a hooked enemy is **linked** to Roadhog (up to 20 m, cannot escape, cannot use movement abilities); on a successful link, Chain Hook is greyed out and locked — if the hook misses, it stays usable as usual; using Take a Breather / Trash Compactor while linked does not break the chain | Reworked |
 | Perks | Scrap Hook / Here, Piggy Piggy / Hogdrogen Exposure / Toxic Exhaust | Scrap Hook / Blast Round / Hogdrogen Exposure / Rock Climber | 2 replaced |
 
 ---
@@ -73,7 +75,7 @@
 | Base health | 600 | 2026-12-08: 650 → 600 |
 | **Scrap Gun (Primary Fire)** | 2 bursts per volley; ammo 12; 86 damage per shot (center pellet 30 + outer pellets 3.5 × 16); 172 per volley (derived); crit multiplier 1.5x; spread 6°; falloff 20–35 m; projectile speed 100 m/s; reload 1.75 s | Reworked 2026-10-07; damage reduced 2026-12-08 |
 | **Trash Compactor (Secondary Fire)** | Absorbs projectiles in front for 2 s; explosion damage 75–170 (25% conversion of absorbed damage); inner radius 2 m / outer radius 6 m, falloff multiplier 30%; impact damage 10 (to verify); −15% move speed while active; cooldown 13 s (5v5) | Added 2026-10-07; 2026-12-08: cooldown 11→13, max 200→170, conversion 30%→25% |
-| **Chain Hook** | Cooldown 6 s (5v5) / 7 s (6v6); pulls target to 4.5 m in front; 0.3 s stun after pull; range and direct damage to verify | Tweaked in the 2026-10-07 rework |
+| **Chain Hook** | Cooldown 6 s (5v5) / 7 s (6v6); range 20 m, direct damage 25; pulls target to 4.5 m in front; 0.3 s stun after pull | Tweaked in the 2026-10-07 rework; range and damage provided by the author, to verify in game |
 | **Take a Breather** | 35% damage reduction; resource drains 33/s, regenerates 10/s; max ~3.03 s (derived); total healing 350, ~115.5 HP/s (derived); cooldown 2 s | Nerfed twice: 2026-12-08 and 2026-12-18 |
 | **Whole Hog (Ultimate)** | Ultimate cost 2,700; infinite ammo; damage per shot 112 (base) / 33.6 (max falloff); 16 pellets per shot; spread 20° (horizontal) / 2° (vertical); falloff range 20–40 m; duration 8 s; max knockback 16 m/s; projectile size 0.02 m; −25% move speed while firing; tags: Crit / Hitscan / Reload / Transform | From in-game ability panel screenshot (verified 2026-12-19), see [evidence-whole-hog-stats-01.png](images/evidence/evidence-whole-hog-stats-01.png) |
 | **Minor Perks** | Scrap Hook: Chain Hook hits reload 4 ammo (2 → 4); Here, Piggy Piggy: Chain Hook cooldown reduced by 80% during Whole Hog |  |
@@ -163,7 +165,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 1. **Mobility**: the ultimate's opening hook gives him a way to hold targets; the new perk "Rock Climber" lets Chain Hook pull him to walls — Roadhog no longer has to walk everywhere on foot.
 2. **Team utility**: 50% of the enemy projectile damage absorbed by Trash Compactor is converted into healing for Roadhog and his allies, so he is no longer just a "walking battery".
-3. **Stronger ultimate**: Whole Hog becomes "throw hook first, then open fire"; a hooked enemy is Tethered beside Roadhog, giving the ultimate a decisive target-locking tool.
+3. **Stronger ultimate**: Whole Hog becomes "throw hook first, then open fire"; a hooked enemy becomes **linked** to Roadhog (up to 20 m, no movement abilities), giving the ultimate a decisive target-locking tool.
 
 ### 4.3 Principles / What We Explicitly Don't Do
 
@@ -181,30 +183,32 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | --- | --- |
 | ![Live kit](images/evidence/evidence-kit-live-01.png) | ![Reworked kit](images/demo/demo-rework-kit-overview-01.png) |
 
-> Left: the current in-game hero info page. Right: how the kit looks with the changes above applied to the ability panel. Per-ability demo images (ultimate, Trash Compactor) are listed in Section 6.
+> Left: the current in-game hero info page. Right: how the kit looks with the changes above applied to the ability panel. Per-ability demo images and video are in Section 6.
 
 ### 5.1 Change Summary
 
 | Item | Live | After rework | Pain points addressed | Design rationale |
 | --- | --- | --- | --- | --- |
-| Whole Hog (Q) | Activates immediately, dealing damage and knockback to enemies in front | **Throws the hook first, then opens Whole Hog**: a hooked enemy is **Tethered** beside Roadhog and cannot escape, while enemies in front take damage and knockback; Chain Hook (Left Shift) is locked during the ultimate | Pain points 2, 5 | Gives the ultimate an opening play to hold targets, instead of just pushing people away |
+| Whole Hog (Q) | Activates immediately, dealing damage and knockback to enemies in front | **Throws the hook first, then opens Whole Hog**: the left hand throws the chain (Left Shift animation) while loading scrap (ultimate animation); a hooked enemy becomes **linked** to Roadhog (similar to Mauga's ultimate), trapped within a 20 m radius of Roadhog and unable to use movement abilities; on a successful link, Left Shift Chain Hook is greyed out and locked — if the hook misses, it stays usable as normal; using E (Take a Breather) or Right-click (Trash Compactor) while linked **does not break the chain** | Pain points 2, 5 | Gives the ultimate an opening play to hold targets, instead of just pushing people away |
 | Trash Compactor (Right-click) | Absorbs enemy projectiles and compacts them into a scrap bomb | **50%** of absorbed enemy projectile damage is converted into healing for **Roadhog and his allies**; still compacts a scrap bomb | Pain points 4, 5 | Taking damage no longer just feeds enemy ults — it heals the team |
 | Minor perk · Blast Round (new, replaces "Here, Piggy Piggy") | Here, Piggy Piggy: Chain Hook cooldown reduced by 80% during Whole Hog | The scrap bomb produced by Trash Compactor **no longer fires automatically**; it fires together with your **next primary attack** | Pain point 2 | Live scrap bombs fire on their own with poor accuracy; firing with your normal shot is more accurate and controllable |
 | Major perk · Rock Climber (new, replaces "Toxic Exhaust") | Toxic Exhaust: enemies in front are slowed 30% and take 20 damage/s while Trash Compactor is active | After Chain Hook hits a wall, **hold the ability** to pull yourself to the target; during the pull, the ability refreshes **50%** faster | Pain points 1, 5 | Gives Roadhog a self-sufficient mobility route: climb ledges, flank, take his own positions |
 | Unchanged | Scrap Gun, Chain Hook base, Take a Breather, minor perk "Scrap Hook", major perk "Hogdrogen Exposure" | Keep 2026-12-18 values | — | — |
 
-> Note: Once Chain Hook is locked during Whole Hog, the old minor perk "Here, Piggy Piggy" (reduces Chain Hook cooldown during Whole Hog) has no effect anymore, so it is replaced by "Blast Round".
+> Note: Once Whole Hog links an enemy, Chain Hook is locked, which makes the old minor perk "Here, Piggy Piggy" (reduces Chain Hook cooldown during Whole Hog) almost useless — so it is replaced by "Blast Round".
 
 ### 5.2 Ability-by-Ability Details
 
 #### ① Whole Hog (Q, reworked)
 
-- **What changes**: Roadhog **throws the hook first**, then opens Whole Hog; if the hook hits an enemy, that enemy is **Tethered** beside Roadhog and cannot escape; meanwhile enemies in front take damage and knockback.
-- **Keyword · Tether**: Tethers a hero to a specific position or area until the Tether ends; removed when the Tether is broken.
-- **Interaction rules**:
-  1. During a Tether, Roadhog using **E (Take a Breather)** removes the Tether.
-  2. During a Tether, Roadhog using **Right-click (Trash Compactor)** also removes the Tether.
-  3. During Whole Hog, **Left Shift (Chain Hook) is locked and cannot be used**.
+- **Animation**: Roadhog throws the chain with his **left hand** (reusing the Chain Hook / Left Shift animation) while loading scrap into his gun with the same hand (the Whole Hog animation), then opens fire with Whole Hog.
+- **Link**: When the hook hits an enemy, the enemy becomes **linked** to Roadhog (similar to Mauga's ultimate). The connecting chain can stretch up to **20 m**; a linked enemy **cannot use movement abilities** and can only move within a **20 m** radius centered on Roadhog — they cannot escape beyond 20 m.
+- **Knockback direction**: Knockback works the same way as live Whole Hog. Against a **linked** enemy: within 20 m they are knocked **backward**; once pushed to the 20 m limit and the chain goes taut, knockback turns **left/right**.
+- **Chain Hook lock rules**:
+  1. If the ultimate **successfully links** an enemy → Left Shift Chain Hook is **greyed out and unusable**.
+  2. If the ultimate **misses** → Chain Hook remains usable just like live Roadhog.
+- **Chain-break rules**: While linked, using **E (Take a Breather)** or **Right-click (Trash Compactor)** does **not** break the chain. (Changed from the earlier "using either breaks it" — this version supersedes it.)
+- **New hook stats**: The ultimate's chain hook reuses Chain Hook's **range of 20 m** and **damage of 25**.
 - **Pain points addressed**: Pain point 2 (vacuum after a missed hook), pain point 5 (cannot create space).
 - **What it solves**: Turns the ultimate from "pushing people away" into a fight-deciding opener that locks a target down and splits the battlefield.
 
@@ -233,19 +237,20 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 ### 5.3 Combos and Number Checks
 
-- **Sample combo**: Q throws hook → hits and Tethers the enemy → Whole Hog deals damage and knocks back nearby enemies; use E (Take a Breather) or Right-click (Trash Compactor) if you need to remove the Tether. (To be calculated)
+- **Sample combo**: Q throws hook → hits and links the enemy (within 20 m, no movement abilities) → Whole Hog deals damage and knocks back according to the rules; E (Take a Breather) / Right-click (Trash Compactor) can be woven in without breaking the chain. (To be calculated)
 - Kill threshold / time-to-kill (TTK): (To be filled in)
 - Cooldown loop: (To be filled in)
 - Comparison with live: (To be filled in)
 
 ### 5.4 Numbers Still to Be Decided (Design Details to Fill In)
 
-- [ ] Tether duration and max range (how far before it breaks automatically)
-- [ ] What counts as "breaking" a Tether (cleanse, invulnerability, movement abilities?)
+- [ ] Duration of the link (until Whole Hog ends, or is there a separate cap?)
+- [ ] What breaks the chain (cleanse, CC immunity, target death, exceeding 20 m?)
+- [ ] What decides the left/right knockback direction once the chain goes taut
 - [ ] How the 50% healing conversion on Trash Compactor is calculated: directly from absorbed damage, or from the converted explosion value? Any healing cap per cast?
 - [ ] Trajectory and damage calculation when "Blast Round" fires with your next primary attack
 - [ ] Pull speed, max distance, and the exact start/end of the "50% faster refresh" for "Rock Climber"
-- [ ] The hook hit-detection window after Whole Hog is activated
+- [ ] The hook detection window and hit priority after Whole Hog is activated
 
 ---
 
@@ -255,7 +260,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 
 | Skill | Demo | What it shows |
 | --- | --- | --- |
-| Whole Hog (Q) · Rework concept | ![Whole Hog rework concept](images/demo/demo-whole-hog-01.webp) | Ultimate throws the hook first: a hooked enemy is Tethered (green ring in the image), then Whole Hog opens fire |
+| Whole Hog (Q) · Rework concept | ![Whole Hog rework concept](images/demo/demo-whole-hog-01.webp) | Ultimate throws the hook first: a hooked enemy becomes linked to Roadhog (green ring in the image), then Whole Hog opens fire |
 | Whole Hog (Q) · Video demo | [▶ Watch the demo video (mp4, ~4 s)](images/demo/demo-whole-hog-02.mp4) | Hook lands, Whole Hog opens fire and burns/knocks back nearby enemies |
 | Trash Compactor (Right-click) · Rework concept | ![Trash Compactor rework concept](images/demo/demo-trash-compactor-01.webp) | Absorbs enemy projectiles; 50% of the damage becomes healing for Roadhog and allies while still compacting a scrap bomb |
 | Major perk · Rock Climber · Rework concept | ![Rock Climber concept: Chain Hook hits a high wall](images/demo/demo-rock-climber-01.webp) ![Rock Climber concept: Chain Hook hits a wall, ready to pull](images/demo/demo-rock-climber-02.webp) | After Chain Hook hits a wall (green marker in the image), hold the ability to pull Roadhog toward it; during the pull, the ability refreshes 50% faster |
@@ -265,10 +270,10 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 ## 7. Balance Risks and Alternatives
 
 ### 7.1 Could Be Too Strong
-(To be filled in — e.g., "Is the ultimate's opening hook + Tether + Whole Hog damage/knockback too oppressive?")
+(To be filled in — e.g., "Is the ultimate's opening hook + link (no movement abilities) + Whole Hog knockback too oppressive?")
 
 ### 7.2 Could Be Too Weak
-(To be filled in — e.g., "Since E/Right-click breaks the Tether, can it ever actually hold anyone?")
+(To be filled in — e.g., "Enemies are capped at 20 m but get pushed further away until the chain goes taut — does that hold anyone in practice?")
 
 ### 7.3 Alternative Designs
 (To be filled in)
@@ -287,6 +292,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 | 2026-12-20 | Repo scoped to Roadhog only: docs/data/images moved to repo root, multi-hero template removed; added English README.en.md |
 | 2026-12-20 | Hero and ability names aligned with the official Simplified Chinese localization (渣客女王, 命令怒吼); repo renamed to "守望先锋英雄重做计划-路霸" |
 | 2026-12-20 | Added two concept images for the major perk "Rock Climber" (Chain Hook hits a wall → hold to pull in) |
+| 2026-12-20 | Added cover image; revised Whole Hog per the author's latest spec: 20 m link (similar to Mauga's ultimate), no movement abilities for the linked enemy, Chain Hook locked only on a successful link; E / Right-click no longer break the chain; added ultimate hook stats (range 20 m, damage 25) and Chain Hook range/damage |
 
 ---
 

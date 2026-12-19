@@ -75,8 +75,14 @@
       "cooldown_seconds_6v6": 7,
       "pull_end_distance_m": 4.5,
       "stun_after_pull_seconds": 0.3,
-      "range_m": "待核对",
-      "damage": "待核对",
+      "range_m": {
+        "value": 20,
+        "source": "作者提供（大招链钩复用数值），待游戏内核对"
+      },
+      "damage": {
+        "value": 25,
+        "source": "作者提供（大招链钩复用数值），待游戏内核对"
+      },
       "patch_change": "2026-10-07 重做：击晕 0.4→0.3 秒；拉至距离 3→4.5 米；5v5 冷却 7→6 秒，6v6 8→7 秒"
     },
     "Take a Breather": {
