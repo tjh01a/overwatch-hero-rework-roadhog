@@ -8,7 +8,7 @@
 
 ![封面：守望先锋英雄重做计划 · 路霸](images/cover.png)
 
-> 🔗 同系列其他英雄重做方案：[哈德逊（Hudson）](https://github.com/tjh01a/overwatch-hero-rework-hudson)
+> 🔗 同系列其他英雄重做方案：[哈德逊（Hudson）](https://github.com/tjh01a/overwatch-hero-rework-hudson)、[D.Mon](https://github.com/tjh01a/overwatch-hero-rework-dmon)
 
 ---
 
