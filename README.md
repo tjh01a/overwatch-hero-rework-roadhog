@@ -263,6 +263,7 @@
 ## 7. 参考来源
 
 - 官方补丁说明与数据出处：[sources.md](sources.md)
+- 早期完整构想稿（v1.0，PDF）：[《守望先锋》路霸英雄重做方案](docs/roadhog-rework-proposal-v1.0.pdf)
 
 ---
 

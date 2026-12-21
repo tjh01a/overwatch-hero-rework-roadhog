@@ -263,6 +263,7 @@ Give Roadhog **mobility**, **team utility**, and a **stronger ultimate**.
 ## 7. Sources
 
 - Official patch notes and data sources: [sources.md](sources.md) (Chinese; links are language-independent)
+- Early full concept document (v1.0, PDF, Chinese): [《守望先锋》路霸英雄重做方案](docs/roadhog-rework-proposal-v1.0.pdf)
 
 ---
 
